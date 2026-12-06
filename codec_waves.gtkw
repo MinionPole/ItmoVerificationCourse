@@ -1,0 +1,40 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Tue Dec  1 21:16:48 2026
+[*]
+[dumpfile] "/home/romay/verification_course/lab1/uvm_codec.vcd"
+[dumpfile_mtime] "Tue Dec  1 21:10:34 2026"
+[dumpfile_size] 33660
+[savefile] "/home/romay/verification_course/lab1/codec_waves.gtkw"
+[timestart] 731690
+[size] 2560 1481
+[pos] -27 -24
+*-13.200000 150810 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] uvm_tb.
+[sst_width] 538
+[signals_width] 222
+[sst_expanded] 1
+[sst_vpaned_height] 464
+@28
+uvm_tb.vif.clock
+uvm_tb.vif.reset
+uvm_tb.vif.io_config_encoding
+uvm_tb.vif.io_req_valid
+uvm_tb.vif.io_req_ready
+@22
+uvm_tb.vif.io_req_bits_data[63:0]
+@28
+uvm_tb.vif.io_encodeMem_ready
+uvm_tb.vif.io_encodeMem_valid
+@22
+uvm_tb.vif.io_encodeMem_addr[63:0]
+@23
+uvm_tb.vif.io_encodeMem_rdata[63:0]
+@28
+uvm_tb.vif.io_res_ready
+uvm_tb.vif.io_res_valid
+@22
+uvm_tb.vif.io_res_bits_data[63:0]
+uvm_tb.vif.io_res_bits_bcnt[6:0]
+[pattern_trace] 1
+[pattern_trace] 0
